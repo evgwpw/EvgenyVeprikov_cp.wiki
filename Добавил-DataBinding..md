@@ -24,6 +24,6 @@ var dp = $(t).datetimepicker( { autoclose: true, format: "dd.mm.yyyy", language:
 
 Весь код примера
 
-https://bso.codeplex.com/SourceControl/latest#bso/bso/scripts/typings/Samples/Binding1/binding1.ts
+https://github.com/evgwpw/EvgenyVeprikov_cp/blob/master/bso/bso/scripts/typings/Samples/Binding1/binding1.ts
 
-https://bso.codeplex.com/SourceControl/latest#bso/bso/html/Samples/Binding1/binding1.html 
+https://github.com/evgwpw/EvgenyVeprikov_cp/blob/master/bso/bso/html/Samples/Binding1/binding1.html
