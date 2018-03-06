@@ -19,3 +19,5 @@
                  
 
 Не большой пример использования в файлах todo.htm/todo.ts.
+
+[DataBinding](https://github.com/evgwpw/EvgenyVeprikov_cp/wiki/%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D0%BB-DataBinding.)
